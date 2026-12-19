@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Grade Calculator</title>
+    </head>
+    <body>
+        <h2>Student Grade Calculator</h2>
+        <script>//Student Grade Calculator
+            //Collect student information 
+            let name= prompt ("Enter student's name");
+            let id = prompt("Enter student's ID");
+            // Calculate average score
+            let subject1 = Number (prompt("Enter score for subject 1:"));
+            let subject2 = Number (prompt("Enter score for subject 2 :"));
+            let subject3 = Number (prompt("Enter score for subject 3:"));
+            // Calculate average
+            let average =(subject1 + subject2 + subject3) / 3;
+            // Determine final grade
+            let grade;
+            if(average >= 90) {grade ="A";}
+            else if(average>=80) {grade= "B"}
+            else if(average>= 70) {grade= "C"}
+            else if(average>= 60) {grade ="D"}
+            else{grade ="F"}
+            // Display student information and results
+            console.log("===== STUDENT REPORT=====");
+            console.log("Student Name: " + name);
+            console.log("Student ID: " + id);
+            console.log("Average Score: " + average.toFixed(2));
+            console.log("Final Grade: " + grade);
+
+        </script>
+    </body>
